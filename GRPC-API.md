@@ -2,21 +2,21 @@
 ## Accounts
 |                             	| Input                 	| Output                	|
 |-----------------------------	|-----------------------	|-----------------------	|
-| AccountCreate               	| ProtoAccountModel     	| ProtoAccountModel     	|
-| AccountList                 	| google.protobuf.Empty 	| ProtoAccountModel     	|
-| AccountDeleteAll            	| google.protobuf.Empty 	| google.protobuf.Empty 	|
-| AccountFind                 	| ProtoAccountNumber    	| ProtoAccountModel     	|
-| AccountUpdate               	| ProtoAccountModel     	| ProtoAccountModel     	|
-| AccountDelete               	| ProtoAccountNumber    	| google.protobuf.Empty 	|
-| GetTransactionsByAccount    	| ProtoAccountNumber    	| ProtoAccountModel     	|
-| DeleteTransactionsByAccount 	| ProtoAccountNumber    	| google.protobuf.Empty 	|
+| AccountCreate               	| AccountCreateParams   	| AccountCreateResponse     	|
+| AccountGetAll                 | google.protobuf.Empty 	| AccountGetAllResponse     	|
+| AccountDeleteAll            	| google.protobuf.Empty 	|  AccountDeleteAllResponse	|
+| AccountFindByAccountId               | AccountFindByAccountIdParams   	| AccountFindByAccountIdResponse     	|
+| AccountUpdate               	| AccountUpdateParams    	| AccountUpdateResponse     	|
+| AccountDeleteByAccountId             | AccountDeleteByAccountIdParams    	| AccountDeleteByAccountIdResponse 	|
+| GetTransactionsByAccountId    	|   GetTransactionsByAccountIdParams  	| GetTransactionsByAccountIdResponse     	|
+| DeleteAllTransactionsByAccountId	| DeleteAllTransactionsByAccountIdParams    	| DeleteAllTransactionsByAccountIdResponse 	|
 
 ## Transactions
 |                      	| Input                  	| Output                	|
 |----------------------	|------------------------	|-----------------------	|
-| TransactionCreate    	| ProtoTransactionModel  	| ProtoTransactionModel 	|
-| TransactionList      	| google.protobuf.Empty  	| ProtoTransactionModel 	|
-| TransactionDeleteAll 	| google.protobuf.Empty  	| google.protobuf.Empty 	|
-| TransactionFind      	| ProtoTransactionNumber 	| ProtoTransactionModel 	|
-| TransactionUpdate    	| ProtoTransactionModel  	| ProtoTransactionModel 	|
-| TransactionDelete    	| ProtoTransactionNumber 	| google.protobuf.Empty 	|
+| TransactionCreate    	| TransactionCreateParams  	| TransactionCreateResponse 	|
+| TransactionGetAll      	| google.protobuf.Empty  	| TransactionGetAllResponse 	|
+| TransactionDeleteAll 	| google.protobuf.Empty  	| TransactionDeleteAllResponse 	|
+| TransactionFindByTransactionId      	| TransactionFindByTransactionIdParams 	|  TransactionFindByTransactionIdResponse	|
+| TransactionUpdate    	| TransactionUpdateParams  	| TransactionUpdateResponse 	|
+| TransactionDeleteByTransactionId    	| TransactionDeleteByTransactionIdParams 	| TransactionDeleteByTransactionIdResponse 	|
